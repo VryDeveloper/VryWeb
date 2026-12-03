@@ -213,6 +213,46 @@ export const projects = [
         links: { repo: 'https://github.com/VryDeveloper/VryGraphic' },
     },
     {
+        id: 'express-coffee',
+        title: 'ExpressCoffee',
+        year: 2026,
+        tier: 'main',
+        categories: ['fullstack', 'web'],
+        status: 'live',
+        cover: 'assets/projects/express-coffee/cover.webp',
+        gallery: ['jornada', 'catalogo', 'produto', 'admin', 'editor', 'mobile'],
+        stack: ['react', 'typescript', 'vite', 'tailwind', 'supabase', 'postgresql', 'zod', 'vercel'],
+        summary: {
+            pt: 'E-commerce de cafés especiais com cara de marca premium: vapor em WebGL que se dispersa sob o cursor, jornada com scroll pinado, carrinho, checkout em etapas e um painel que administra pedidos, clientes, catálogo, textos e imagens.',
+            en: 'A specialty coffee e-commerce that feels like a premium brand: WebGL steam that disperses under the cursor, a pinned scroll journey, cart, step-by-step checkout and a panel that manages orders, customers, catalog, copy and images.',
+        },
+        problem: {
+            pt: 'Uma loja pequena precisa parecer premium sem pesar, e o dono tem que conseguir trocar preços, textos e fotos sozinho. Ao mesmo tempo, cada cliente só pode ver os próprios pedidos e só o administrador pode mexer no conteúdo.',
+            en: 'A small store has to feel premium without getting heavy, and the owner must be able to change prices, copy and photos alone. At the same time, each customer may only see their own orders and only the admin may touch the content.',
+        },
+        solution: {
+            pt: 'O conteúdo do site vive no Supabase e é aplicado sobre os dados padrão antes do primeiro render, então nenhuma página precisou mudar. O painel gera os formulários a partir do formato dos próprios dados, e as regras de acesso ficam no banco (Row Level Security), não no front-end.',
+            en: 'The site content lives in Supabase and is applied over the default data before the first render, so no page had to change. The panel builds its forms from the shape of the data itself, and access rules live in the database (Row Level Security), not in the front-end.',
+        },
+        highlights: {
+            pt: [
+                'Vapor do café em shader WebGL (fbm com domain warping) que se abre onde o cursor passa e se recompõe',
+                'Jornada pinada com GSAP ScrollTrigger, luz de vela que segue o mouse e luzes que mudam de cor a cada etapa',
+                'Painel de administração: pedidos com mudança de situação, clientes, catálogo, textos e envio de imagens',
+                'Login, cadastro e pedidos reais no Supabase, com Row Level Security protegendo cada tabela',
+                'Lenis, Framer Motion, cards com tilt 3D e "voar para o carrinho", com movimento reduzido respeitado',
+            ],
+            en: [
+                'Coffee steam as a WebGL shader (fbm with domain warping) that opens where the cursor passes and recomposes',
+                'Pinned journey with GSAP ScrollTrigger, a candle light that follows the mouse and lights that change color at each step',
+                'Admin panel: orders with status changes, customers, catalog, copy and image uploads',
+                'Real sign-up, login and orders on Supabase, with Row Level Security guarding every table',
+                'Lenis, Framer Motion, 3D tilt cards and fly-to-cart, with reduced motion respected',
+            ],
+        },
+        links: { demo: 'https://avad-coffee.vercel.app' },
+    },
+    {
         id: 'linkpulse',
         title: 'LinkPulse',
         year: 2026,
