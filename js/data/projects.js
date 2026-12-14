@@ -41,6 +41,7 @@ export const techs = {
     claude:        { name: 'Claude API',     icon: 'bi bi-stars',                         group: 'ai' },
     gemini:        { name: 'Gemini API',     icon: 'devicon-google-plain colored',        group: 'ai' },
     llmrouting:    { name: 'LLM routing',    icon: 'bi bi-diagram-3-fill',                group: 'ai' },
+    ollama:        { name: 'Ollama (LLM local)', icon: 'bi bi-cpu',                       group: 'ai' },
 
     android:       { name: 'Android',        icon: 'devicon-android-plain colored',       group: 'platform' },
     unity:         { name: 'Unity',          icon: 'devicon-unity-plain',                 group: 'platform' },
@@ -211,6 +212,51 @@ export const projects = [
             ],
         },
         links: { repo: 'https://github.com/VryDeveloper/VryGraphic' },
+    },
+    {
+        id: 'vryprompt',
+        title: 'VryPrompt',
+        year: 2026,
+        tier: 'main',
+        categories: ['ai'],
+        status: 'production',
+        icon: 'bi-lightning-charge-fill',
+        code: 'fala → Hex → qwen3 local → prompt colado',
+        tests: 8,
+        metrics: [
+            { value: '<2 s', label: { pt: 'por ditado', en: 'per dictation' } },
+            { value: 'R$ 0', label: { pt: 'sem API paga', en: 'no paid API' } },
+        ],
+        stack: ['typescript', 'nodejs', 'ollama'],
+        summary: {
+            pt: 'Transforma o que eu dito por voz em prompts claros para IA: a fala solta e repetida vira Objetivo, Contexto e Requisitos, colados direto no Claude, no VS Code ou no terminal. Roda 100% local e de graça.',
+            en: 'Turns what I dictate into clear prompts for AI: loose, repetitive speech becomes Objective, Context and Requirements, pasted straight into Claude, VS Code or the terminal. Runs 100% locally and for free.',
+        },
+        problem: {
+            pt: 'Falar é mais rápido que digitar, mas a transcrição sai bagunçada (frases soltas, repetições, ideias espalhadas) e vira um prompt ruim. Usar uma API paga para arrumar cada ditado não fazia sentido.',
+            en: 'Speaking is faster than typing, but the transcript comes out messy (loose sentences, repetitions, scattered ideas) and makes a poor prompt. Paying for an API to fix every dictation made no sense.',
+        },
+        solution: {
+            pt: 'Em vez de um app novo, o VryPrompt é um transform do Hex, o app de ditado que eu já usava: entra entre a transcrição e a colagem. O texto vai para o Qwen3 rodando no Ollama na minha placa de vídeo, e o modo é escolhido pelo app em foco. Se o modelo falhar, o Hex cola o texto original.',
+            en: 'Instead of a new app, VryPrompt is a transform for Hex, the dictation app I already used: it sits between transcription and paste. The text goes to Qwen3 running on Ollama on my GPU, and the mode is picked by the focused app. If the model fails, Hex pastes the original text.',
+        },
+        highlights: {
+            pt: [
+                'Dois modos por app: prompt otimizado no Claude, VS Code e terminal, e só limpar no resto',
+                'Modelo local (Qwen3 8B) com raciocínio desligado: menos de 2 s por ditado, sem custo e sem internet',
+                'Fala curta continua curta; só fala longa ganha Objetivo / Contexto / Requisitos, sem inventar requisitos',
+                'Prompts com exemplos (few-shot), editáveis e recarregados na hora pelo Hex',
+                'Nada se perde: erro ou demora cola o texto original; 8 testes automatizados',
+            ],
+            en: [
+                'Two modes per app: optimized prompt in Claude, VS Code and the terminal, plain cleanup everywhere else',
+                'Local model (Qwen3 8B) with thinking off: under 2 s per dictation, no cost and no internet',
+                'Short speech stays short; only long speech gets Objective / Context / Requirements, with no invented requirements',
+                'Few-shot prompts, editable and hot-reloaded by Hex',
+                'Nothing is lost: an error or timeout pastes the original text; 8 automated tests',
+            ],
+        },
+        links: { repo: 'https://github.com/VryDeveloper/VryPrompt' },
     },
     {
         id: 'express-coffee',
